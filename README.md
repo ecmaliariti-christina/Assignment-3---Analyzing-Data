@@ -15,8 +15,8 @@ genreLyrics_test.csv
 
 Before classification:
 
-Lyrics are cleaned by removing annotations such as [Chorus] or [Verse]
-Only the first 300 characters of each song are used
+Lyrics are cleaned by removing annotations such as [Chorus] or [Verse].
+Only the first 300 characters of each song are used.
 Very short lyrics (less than 50 characters) are labeled as "Unknown"
 
 This was done to standardize input length and reduce noise.
