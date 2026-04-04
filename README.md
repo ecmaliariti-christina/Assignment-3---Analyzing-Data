@@ -8,7 +8,7 @@ This project explores how Large Language Models (LLMs) can be used to classify s
 
 The dataset consists of song lyrics labeled with genres. It is split into:
 
-genreLyrics_train.csv
+genreLyrics_train.csv and
 genreLyrics_test.csv
 
 ## Preprocessing
