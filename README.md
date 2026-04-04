@@ -35,9 +35,9 @@ In the few-shot setting, the model is given a small number of example classifica
 
 Predictions from both prompting strategies are compared against the true labels using:
 
-Precision
-Recall
-F1-score
+Precision,
+Recall,
+F1-score,
 Accuracy
 
 
@@ -51,6 +51,9 @@ Few-shot prompting did not consistently improve performance, possibly due to lim
 
 ## Tools & Libraries
 Python
+
 Pandas
+
 Scikit-learn
+
 Ollama 
