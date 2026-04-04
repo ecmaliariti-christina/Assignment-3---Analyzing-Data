@@ -4,8 +4,6 @@
 
 This project explores how Large Language Models (LLMs) can be used to classify song lyrics into genres using different prompting strategies. Specifically, it compares zero-shot and few-shot prompting to evaluate how well the model can assign genres based on lyrical content.
 
-The model used in this project is Gemma3, accessed locally through Ollama.
-
 ## Data
 
 The dataset consists of song lyrics labeled with genres. It is split into:
